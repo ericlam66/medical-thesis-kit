@@ -1,6 +1,7 @@
 {
   "name": "medical-thesis-kit",
-  "version": "0.1.0",
-  "description": "医学学位论文写作、段落润色与模拟盲审",
+  "version": "0.2.0",
+  "description": "医学学位论文写作与润色、SCMRF 五维盲审、图文核对和送审前检查",
+  "author": {"name": "Medical Thesis Kit contributors"},
   "license": "MIT"
 }
