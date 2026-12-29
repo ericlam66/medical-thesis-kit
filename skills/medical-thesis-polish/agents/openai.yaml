@@ -1,0 +1,4 @@
+interface:
+  display_name: "医学学位论文润色 Skill v1.0.0"
+  short_description: "润色医学学位论文，核对中英文摘要、统计结果与讨论中的证据边界"
+  default_prompt: "请用 $medical-thesis-polish 润色下列医学学位论文段落，保留数据与引文，单列需要我核实的内容。"
